@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Analysiswerkstatt · Ableitung und Integral</title>
+<meta name="description" content="Ableitung und Integral zum Ausprobieren: Aus der Sekante wird die Tangente, aus Streifen wird die Fläche. Mit Alltagsszenen und Antworten auf typische Fehlvorstellungen, Klasse 11 bis 13.">
+<meta name="theme-color" content="#f6f1e4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e4a5a'/%3E%3Cpath d='M8 50 Q24 50 34 30 T58 12' fill='none' stroke='%23e6a100' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M16 56 L56 20' stroke='%23d9482b' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass+Mono:wght@400;500;600&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Zilla+Slab:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="kopf wrap">
+    <div>
+      <p class="kicker">Mathematik · Analysis, Klasse 11–13</p>
+      <h1>Die Analysiswerkstatt</h1>
+    </div>
+    <p class="lead">Aus der Sekante wird die Tangente, aus Streifen wird die Fläche.</p>
+  </header>
+
+  <section class="held wrap" aria-label="Modell zu Ableitung und Integral">
+    <div class="links">
+      <div class="seg zwei" id="modus" role="group" aria-label="Modus">
+        <button type="button" data-modus="abl" aria-pressed="true">Ableitung: Steigung</button>
+        <button type="button" data-modus="int" aria-pressed="false">Integral: Fläche</button>
+      </div>
+      <div class="plotbox gross"><canvas id="gf" role="img" aria-label="Graph der Funktion f"></canvas></div>
+      <div class="plotbox klein"><canvas id="gg" role="img" aria-label="Zweiter Graph"></canvas></div>
+      <p class="hinweis" id="hinweis" aria-live="polite"></p>
+    </div>
+
+    <aside class="rechts" aria-label="Modus, Funktion, Regler und Alltagsszene">
+      <div class="seg fun" id="funktionen" role="group" aria-label="Funktion f"></div>
+      <dl class="werte" id="werte"></dl>
+      <div class="regler" id="regler"></div>
+      <div class="optionen" id="optionen" role="group" aria-label="Darstellung"></div>
+      <figure class="szene">
+        <div class="szene-bild" id="szene" aria-hidden="true"></div>
+        <figcaption><p id="szene-satz"></p><p class="grenze"><strong>Grenze des Vergleichs</strong> <span id="grenze"></span></p></figcaption>
+      </figure>
+    </aside>
+  </section>
+
+  <section class="lernweg wrap" aria-labelledby="lernweg-titel">
+    <h2 id="lernweg-titel">Vier Schritte</h2>
+    <ol class="schritte" id="schritte"></ol>
+  </section>
+
+  <section class="pruefen wrap" id="pruefen" aria-labelledby="pruefen-titel">
+    <h2 id="pruefen-titel">Stimmt das? Prüfe es im Modell</h2>
+    <p class="sub">Diese Sätze hört man oft. Überlege zuerst selbst, dann stellt das Modell den passenden Fall ein.</p>
+    <div class="karten" id="karten"></div>
+  </section>
+
+  <footer class="fuss wrap">Alle Werte werden im Modell berechnet. Die Alltagsszenen sind vereinfacht. Quellen zu den Fehlvorstellungen: <a href="https://github.com/hinnerk-1/analysiswerkstatt/blob/main/RECHERCHE.md">RECHERCHE.md</a></footer>
+</main>
+<script>/* iOS: Doppeltipp-Zoom sicher abfangen (auch in Apps); der zweite Tipp wirkt trotzdem */
+{let t0=0,sx=0,sy=0;document.addEventListener('touchstart',e=>{if(e.touches.length===1){sx=e.touches[0].clientX;sy=e.touches[0].clientY}},{passive:true});document.addEventListener('touchend',e=>{if(e.touches.length)return;const p=e.changedTouches&&e.changedTouches[0];if(p&&Math.hypot(p.clientX-sx,p.clientY-sy)>=10)return;const n=performance.now(),el=e.target;if(n-t0<380&&!el.closest('input,textarea,select,canvas')){e.preventDefault();(el.closest('button,a,label')||el).click?.()}t0=n},{passive:false})}</script>
+</body>
+</html>
