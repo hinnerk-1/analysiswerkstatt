@@ -19,4 +19,4 @@ Eigenes Design „Messprotokoll“: Millimeterpapier in warmem Cremeton, tiefes 
 Statisch ohne Build: `index.html`, `style.css`, `app.js`. Repo `hinnerk-1/analysiswerkstatt`, GitHub Pages aus `main`.
 
 ## Stand
-12.12.2026: Erster Stand gebaut. Siehe Git-Verlauf. Offen: Prüfung auf echtem iPad/iPhone; Fehlvorstellungen gegen Fachliteratur prüfen (`RECHERCHE.md`).
+13.12.2026: Befunde aus Prüfbericht umgesetzt (exakte Klassifikation kritischer Stellen über `crit`, sauberes `sin x`-Regler-Snapping, Prüfkarten schalten Ebenen ein und bieten „Aufdecken“ + „Im Modell prüfen“ mit Hinweis-Fokus, dynamische Badewannen-Szene, intuitive `h`-Regler-Richtung mit `aria-valuetext`, `F − |C|`-Formatierung, erweitertes `x₀`-Maximum, Canvas-Label-Clipping, WCAG-Kontraste ≥ 4,5:1, weiche Schatten, mobile `#modus`-Position). Offen: Prüfung auf echtem iPad/iPhone.
